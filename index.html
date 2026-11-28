@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Smokey Island</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Smokey Island">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#0b2a39">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, Arial, sans-serif; background: #f4f7f8; color: #1a293d; text-align: center; }
+  .kopf { background: #0b2a39; color: #fff; padding: 18px 16px; font-size: 20px; font-weight: 700; }
+  main { padding: 28px 20px; max-width: 420px; margin: 0 auto; }
+  img { width: 160px; height: 160px; border-radius: 28px; box-shadow: 0 2px 8px rgba(0,0,0,.12); }
+  a.knopf { display: block; margin: 26px 0 18px; padding: 15px; border-radius: 12px; background: #0b7f84; color: #fff; font-weight: 700; font-size: 18px; text-decoration: none; }
+  .hinweis { font-size: 15px; color: #59636e; line-height: 1.45; }
+</style>
+</head>
+<body>
+<div class="kopf">Smokey Island</div>
+<main>
+  <img src="icon-512.png" alt="">
+  <a class="knopf" id="los" href="https://script.google.com/macros/s/AKfycbwcrLIajh0eS9-neV0wyebIkWVANA-pkFs0mIvCYLyhzcY25iz7shXAsPMHo2tKXkM/exec">Projektcockpit öffnen</a>
+  <div class="hinweis">Auf dem iPhone in Safari: Teilen antippen und „Zum Home-Bildschirm“ wählen. Danach öffnet das Symbol das Cockpit direkt.</div>
+</main>
+<script>
+  // Vom Home-Bildschirm gestartet: direkt zum Cockpit weiterleiten
+  var standalone = window.navigator.standalone === true || (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches);
+  if (standalone) { location.replace(document.getElementById('los').href); }
+</script>
+</body>
+</html>
